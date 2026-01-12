@@ -23,7 +23,7 @@
          <input type="number" name="atrasos" placeholder="Digite o número de atrasos por mês">
 <br>
         <!--Botão-->
-         <button class="btn btn-warning">Enviar</button>
+         <button class="btn btn-warning">Submeter</button>
   </form>
     
 </div>
